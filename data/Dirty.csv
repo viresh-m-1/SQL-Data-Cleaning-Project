@@ -1,0 +1,50 @@
+﻿Id,EmployeeName___(1),JobTitle,BasePay,OvertimePay,OtherPay,Benefits,Year,Notes,Agency,Status,AnnualBonus,BloodType
+1,Nathaniel Ford,General Manager-Metropolitan Transit Authority,167411.18,0,400184.25,,2011,6.2,San Francisco,,,O+
+2,Gary Jimenez,Captain Iii (Police Department),155966.02,245131.88,137811.38,,2011,1.7,San Francisco,148,,O+
+3,Albert Pardini,Captain Iii (Police Department),212739.13,106088.18,16452.6,,2011,9.9,San Francisco,,226452.6983,B+
+4,Christopher Chong,Wire Rope Cable Maintenance Mechanic,77916,56120.71,198306.9,,2011,8.5,San Francisco,148,,AB+
+5,Patrick Gardner,"Deputy Chief Of Department,(Fire Department)",134401.6,,182234.59,,2011,3.5,San Francisco,,,O+
+6,David Sullivan,Assistant Deputy Chief Ii,118602,8601,189082.74,,2011,3.8,San Francisco,,,B+
+7,Alson Lee,"Battalion Chief, (Fire Department)",92492.01,,134426.14,,2011,8.2,San Francisco,,,O+
+8,David Kushner,Deputy Director Of Investments,256576.96,0,51322.5,,2011,4.5,San Francisco,,,A+
+9,Michael Morris,"Battalion Chief, (Fire Department)",176932.64,86362.68,40132.23,,2011,6.4,San Francisco,,,O+
+10,Joanne Hayes-White,"Chief Of Department, (Fire Department)",285262,0,17115.73,,2011,1.4,San Francisco,,,O+
+11,Arthur Kenney,"Assistant Chief Of Department, (Fire Department)",194999.39,71344.88,33149.9,,2011,4,San Francisco,148,,O+
+12,Patricia Jackson,Captain Iii (Police Department),99722,,110804.3,,2011,1.6,San Francisco,148,,B+
+13,Edward Harrington,Executive Contract Employee,294580.02,,0,,2011,6.8,San Francisco,,,A+
+14,John Martin,Department Head V,271329.03,0,21342.59,,2011,8.8,San Francisco,,,O-
+15,David Franklin,"Battalion Chief, (Fire Department)",174872.64,74050.3,37424.11,,2011,1,San Francisco,148,,O+
+16,Richard Corriea,"Commander Iii, (Police Department)",198778.01,73478.2,13957.65,,2011,8.8,San Francisco,,,O+
+17,Amy Hart,Department Head V,268604.57,0,16115.86,,2011,8.2,San Francisco,,,A+
+18,Sebastian Wong,"Captain, Emergencycy Medical Services",140546.87,119397.26,18625.08,,2011,5.9,San Francisco,,,O+
+19,Marty Ross,"Battalion Chief, (Fire Department)",168692.63,69626.12,38115.47,,2011,7.8,San Francisco,148,,O+
+20,Ellen Moffatt,Assistant Medical Examiner,257510.59,880.16,16159.5,,2011,1.8,San Francisco,148,,A+
+21,Venus Azar,Assistant Medical Examiner,257510.48,0,16679.79,,2011,8.7,San Francisco,,,O+
+22,Judy Melinek,Assistant Medical Examiner,257510.44,377.21,15883.56,,2011,5.5,San Francisco,,,O+
+23,George Garcia,"Captain, Fire Suppression",140546.88,,39955.25,,2011,3,San Francisco,148,,A+
+24,Victor Wyrsch,"Battalion Chief, (Fire Department)",168692.63,77896.14,24083.86,,2011,9.4,San Francisco,148,283658.8268,O+
+25,Joseph Driscoll,"Captain, Fire Suppression",140546.86,,31909.28,,2011,3.4,San Francisco,,,O+
+26,Gregory Suhr,Chief Of Police,256470.41,0,11522.18,,2011,7.6,San Francisco,,,A+
+27,John Hanley,"Captain, Fire Suppression",92080.8,40008,133695.76,,2011,9.9,San Francisco,,239071.8144,A+
+28,Raymond Guzman,"Battalion Chief, (Fire Department)",168692.59,80706.88,16063.99,,2011,0.9,San Francisco,,,B+
+29,Denise Schmitt,Deputy Chief Iii (Police Department),261717.6,0,2357,,2011,6,San Francisco,,,O+
+30,Monica Fields,"Deputy Chief Of Department,(Fire Department)",246225.6,0,15140.54,,2011,3.8,San Francisco,,,A-
+31,Harlan Kelly-Jr,Executive Contract Employee,234325.02,0,25972.64,,2011,4.7,San Francisco,148,,O+
+32,David Shinn,Deputy Chief Iii (Police Department),254027.63,0,5899.48,,2011,3.8,San Francisco,,,O+
+33,Gary Amelio,Department Head V,248895.7,0,10789.18,,2011,8.8,San Francisco,,,O+
+34,John Tursi,"Inspector Iii, (Police Department)",104861.39,,103499.39,,2011,9.9,San Francisco,148,212548.7754,A+
+35,Jose Velo,"Battalion Chief, (Fire Department)",177781.25,,20658,,2011,7.5,San Francisco,,,AB+
+36,Khoa Trinh,Electronic Maintenance Technician,101953.2,,16483.94,,2011,5.1,San Francisco,,,A+
+37,Susan Currin,"Administrator, Sfgh Medical Center",245124.44,0,12000,,2011,9.5,San Francisco,148,300316.8944,A+
+38,James Bosch,"Inspector Iii, (Police Department)",110661.2,31162.04,111446.2,,2011,7.9,San Francisco,148,,O+
+39,Jones Wong,Lieutenant Iii (Police Department),132202.26,52648.92,67083.83,,2011,3.8,San Francisco,,,A+
+40,Brendan Ward,"Battalion Chief, (Fire Department)",147158.85,64985.85,39540.46,,2011,5,San Francisco,,,O-
+41,Michael Thompson,"Battalion Chief, (Fire Department)",168692.66,60847.56,21055.17,,2011,10,San Francisco,,364823.5158,O+
+42,Thomas Abbott,"Battalion Chief, (Fire Department)",168692.63,,21954.96,,2011,1,San Francisco,148,,O+
+43,Thomas Siragusa,"Deputy Chief Of Department,(Fire Department)",218930.76,4078,27330.59,,2011,9.7,San Francisco,,297036.0353,O+
+44,Michael Thompson,Firefighter,123013.02,111729.65,15575.26,,2011,1,San Francisco,,,A-
+45,Sharon Mccole Wicher,Nursing Supervisor Psychiatric,196081.86,,54040.18,,2011,4.7,San Francisco,,,B-
+46,Edwin Lee,Mayor,249375.02,0,0,,2011,2.7,San Francisco,148,,O+
+47,Bryan Rubenstein,"Battalion Chief, (Fire Department)",168692.64,66199.23,14401.43,,2011,7.5,San Francisco,148,,A+
+48,Trent Rhorer,Department Head V,248895.77,0,0,,2011,5.3,San Francisco,,,A+
+49,James Dudley,Deputy Chief Iii (Police Department),233867.6,0,14851.04,,2011,6.9,San Francisco,,,O+
